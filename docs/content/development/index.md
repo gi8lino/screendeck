@@ -169,14 +169,14 @@ ScreenDeck uses [Lore](https://github.com/gi8lino/lore) to build the Markdown un
 
 ```text
 docs/
-├── site.toml
+├── site.yaml
 ├── package.json
 ├── package-lock.json
 ├── content/
 └── screenshots/
 ```
 
-`docs/site.toml` defines the public site URL, navigation style, branding, crawler policy, and the `docs/site/` output directory. Node.js development dependencies remain under `docs/node_modules/` for Prettier and Playwright.
+`docs/site.yaml` defines the public site URL, navigation style, branding, crawler policy, and the `docs/site/` output directory. Node.js development dependencies remain under `docs/node_modules/` for Prettier and Playwright.
 
 Build the same static site used by GitHub Pages:
 
@@ -200,7 +200,7 @@ The repository must have **Settings → Pages → Build and deployment → Sourc
 
 ## Documentation navigation
 
-Lore derives the documentation hierarchy directly from the Markdown paths. `docs/site.toml` uses top-bar navigation so Configuration, Deployment, Development, and Security stay available as the main sections without a separate navigation manifest. Nested Markdown files automatically appear below their parent section.
+Lore derives the documentation hierarchy directly from the Markdown paths. `docs/site.yaml` uses top-bar navigation so Configuration, Deployment, Development, and Security stay available as the main sections without a separate navigation manifest. Nested Markdown files automatically appear below their parent section.
 
 ## Documentation screenshots
 

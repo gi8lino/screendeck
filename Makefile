@@ -25,7 +25,7 @@ GOLANGCI_LINT := bin/golangci-lint
 
 ## Documentation
 DOCS_DIR := docs
-SITE_CONFIG ?= $(DOCS_DIR)/site.toml
+SITE_CONFIG ?= $(DOCS_DIR)/site.yaml
 SITE_OUTPUT := $(DOCS_DIR)/site
 SITE_PORT = $(call dev-port,site)
 SITE_URL = "http://127.0.0.1:$(SITE_PORT)/"
